@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>楼体泛光照明设计与光污染校核系统</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="./src/ui/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">FLS</div>
+        <div>
+          <div class="brand-title">泛光照明工作室</div>
+          <div class="brand-sub">Facade Lighting Studio</div>
+        </div>
+      </div>
+      <nav id="nav"></nav>
+      <div class="sidebar-foot">
+        <div id="scheme-meta"></div>
+      </div>
+    </aside>
+    <main id="main">
+      <div id="viewport">
+        <canvas id="render-canvas"></canvas>
+        <div id="hud"></div>
+        <div id="fps-badge"></div>
+      </div>
+      <section id="panel"></section>
+    </main>
+  </div>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>
