@@ -1,0 +1,36 @@
+{
+  "name": "facade-floodlight-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Brighter-than-code: browser-based facade floodlighting design & light-pollution compliance studio",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "gen:ies": "node scripts/gen-ies.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "shots": "node scripts/shots.mjs"
+  },
+  "dependencies": {
+    "@babylonjs/core": "^9.38.0",
+    "earcut": "^3.0.2",
+    "idb": "^8.0.4",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/earcut": "^3.0.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "playwright": "^1.65.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}
